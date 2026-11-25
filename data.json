@@ -1,11 +1,57 @@
 {
-  "generatedAt": "2026-11-22T21:51:03.900Z",
+  "generatedAt": "2026-11-25T14:29:31.524Z",
   "lines": [
     {
       "key": "rc",
       "label": "RC 稳定线",
       "repo": "zq0929/dsh-rc",
       "releases": [
+        {
+          "tag": "dsh-v0.2.2-rc.5",
+          "version": "0.2.2-rc.5",
+          "title": "DeepSeek Harness desktop 0.2.2-rc.5",
+          "published": "2026-11-25T08:44:47Z",
+          "prerelease": true,
+          "url": "https://github.com/zq0929/dsh-rc/releases/tag/dsh-v0.2.2-rc.5",
+          "assets": [
+            {
+              "name": "deepseek-harness-0.2.2-rc.5-macos-arm64.dmg",
+              "url": "https://github.com/zq0929/dsh-rc/releases/download/dsh-v0.2.2-rc.5/deepseek-harness-0.2.2-rc.5-macos-arm64.dmg",
+              "size": 276930192,
+              "digest": "sha256:54e77b69be5535e9cb974280ce79c597d7555bfd96e426d740b3c4f3e94a93fb"
+            },
+            {
+              "name": "deepseek-harness-0.2.2-rc.5-macos-arm64.zip",
+              "url": "https://github.com/zq0929/dsh-rc/releases/download/dsh-v0.2.2-rc.5/deepseek-harness-0.2.2-rc.5-macos-arm64.zip",
+              "size": 376746072,
+              "digest": "sha256:94bc95e3a4e08fe3b6d44f21f34d2178b4cc96ee5d82cbffab11885378edcb34"
+            },
+            {
+              "name": "deepseek-harness-0.2.2-rc.5-macos-x64.dmg",
+              "url": "https://github.com/zq0929/dsh-rc/releases/download/dsh-v0.2.2-rc.5/deepseek-harness-0.2.2-rc.5-macos-x64.dmg",
+              "size": 299283006,
+              "digest": "sha256:26050d8f86073bc95607efd214ce9e8ca60da06e536223e0bb0cabbcc5c3c078"
+            },
+            {
+              "name": "deepseek-harness-0.2.2-rc.5-macos-x64.zip",
+              "url": "https://github.com/zq0929/dsh-rc/releases/download/dsh-v0.2.2-rc.5/deepseek-harness-0.2.2-rc.5-macos-x64.zip",
+              "size": 389715343,
+              "digest": "sha256:b186b67f8c77b45bafefe0c6178b975e37b8dc6fab0c1dca9250284b31cbfdbb"
+            },
+            {
+              "name": "deepseek-harness-0.2.2-rc.5-windows-x64-unsigned.exe",
+              "url": "https://github.com/zq0929/dsh-rc/releases/download/dsh-v0.2.2-rc.5/deepseek-harness-0.2.2-rc.5-windows-x64-unsigned.exe",
+              "size": 323122201,
+              "digest": "sha256:115b7bc74baf0a5dc1c8b58d22e715bae5e0b2427980ab0fe11c51ee3548c5d9"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/zq0929/dsh-rc/releases/download/dsh-v0.2.2-rc.5/SHA256SUMS.txt",
+              "size": 555,
+              "digest": "sha256:4f81d4547ad5c093ed644250b15fd07bab3ba52f42828eeb73f8259c968aaf2a"
+            }
+          ]
+        },
         {
           "tag": "dsh-v0.2.2-rc.4",
           "version": "0.2.2-rc.4",
