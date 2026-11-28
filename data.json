@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T14:29:31.524Z",
+  "generatedAt": "2026-11-28T20:12:00.815Z",
   "lines": [
     {
       "key": "rc",
@@ -289,6 +289,52 @@
       "label": "Alpha 尝鲜线",
       "repo": "zq0929/dsh-alpha",
       "releases": [
+        {
+          "tag": "dsh-v0.2.3-alpha.3",
+          "version": "0.2.3-alpha.3",
+          "title": "DeepSeek Harness desktop 0.2.3-alpha.3",
+          "published": "2026-11-28T18:52:05Z",
+          "prerelease": true,
+          "url": "https://github.com/zq0929/dsh-alpha/releases/tag/dsh-v0.2.3-alpha.3",
+          "assets": [
+            {
+              "name": "deepseek-harness-0.2.3-alpha.3-macos-arm64.dmg",
+              "url": "https://github.com/zq0929/dsh-alpha/releases/download/dsh-v0.2.3-alpha.3/deepseek-harness-0.2.3-alpha.3-macos-arm64.dmg",
+              "size": 281146730,
+              "digest": "sha256:bd3c1d0b9210918c1af839441cc5aa77250ac4698d3842ff5bdc62cc1104bb7b"
+            },
+            {
+              "name": "deepseek-harness-0.2.3-alpha.3-macos-arm64.zip",
+              "url": "https://github.com/zq0929/dsh-alpha/releases/download/dsh-v0.2.3-alpha.3/deepseek-harness-0.2.3-alpha.3-macos-arm64.zip",
+              "size": 382075408,
+              "digest": "sha256:c39612d6707a155f32ce541dfbf0960723d2c54256b494c58c047b730ab9a899"
+            },
+            {
+              "name": "deepseek-harness-0.2.3-alpha.3-macos-x64.dmg",
+              "url": "https://github.com/zq0929/dsh-alpha/releases/download/dsh-v0.2.3-alpha.3/deepseek-harness-0.2.3-alpha.3-macos-x64.dmg",
+              "size": 303170165,
+              "digest": "sha256:512ee25236a52c6bac6747ad597d0f6506da76108fab9ce6b1c8ece4c34ff5bf"
+            },
+            {
+              "name": "deepseek-harness-0.2.3-alpha.3-macos-x64.zip",
+              "url": "https://github.com/zq0929/dsh-alpha/releases/download/dsh-v0.2.3-alpha.3/deepseek-harness-0.2.3-alpha.3-macos-x64.zip",
+              "size": 394778371,
+              "digest": "sha256:4de373ce64a0cc4233831d3c36813c211eb67be96abbd02ab54fd30ffe5a5241"
+            },
+            {
+              "name": "deepseek-harness-0.2.3-alpha.3-windows-x64-unsigned.exe",
+              "url": "https://github.com/zq0929/dsh-alpha/releases/download/dsh-v0.2.3-alpha.3/deepseek-harness-0.2.3-alpha.3-windows-x64-unsigned.exe",
+              "size": 327090600,
+              "digest": "sha256:2f728c4e402b17b83645d837b16532d14b10aa5753aff26c31441a5b40232464"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/zq0929/dsh-alpha/releases/download/dsh-v0.2.3-alpha.3/SHA256SUMS.txt",
+              "size": 570,
+              "digest": "sha256:02d16dfe26aaab65b7a626f3ad4c1181a45964ef98738701e0126454a8b5ab95"
+            }
+          ]
+        },
         {
           "tag": "dsh-v0.2.3-alpha.2",
           "version": "0.2.3-alpha.2",
